@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": "c886",
+      "productName": "hair dryer",
+      "productPrice": "800",
+      "dateOfManufacture": "2025-09-03"
+    },
+    {
+      "id": "b8e7",
+      "productName": "sofa",
+      "productPrice": "20000",
+      "dateOfManufacture": "2020-05-29"
+    },
+    {
+      "id": "792f",
+      "productName": "laptop",
+      "productPrice": "50000",
+      "dateOfManufacture": "2021-01-10"
+    },
+    {
+      "id": "f099",
+      "productName": "laptop",
+      "productPrice": "60000",
+      "dateOfManufacture": "2025-09-01"
+    }
+  ]
+}
